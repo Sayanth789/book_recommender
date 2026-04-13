@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Gradio temp files
+gradio_cached_examples/
+
+# LangChain / Chroma DB (VERY IMPORTANT)
+chroma/
+*.sqlite3
+
+# HuggingFace cache (optional, saves space)
+.cache/
+huggingface/
+
+# Large data files (optional depending on size)
+*.csv
+*.txt
+*.json
+
+# VS Code / IDE
+.vscode/
+.idea/
